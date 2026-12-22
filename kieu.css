@@ -284,3 +284,9 @@ dialog.to button{position:absolute;min-width:48px;min-height:48px;border:0;backg
 #g-ve{top:20%;height:62%}#g-mau{top:20%;gap:6px;width:19.5%}
 @media(min-width:761px){.mo2{--h:clamp(600px,calc(100svh - 76px),1120px);height:var(--h);min-height:0;grid-template-columns:minmax(0,1fr) min(62%,calc(var(--h)*1.22))}.mo2 h1{font-size:clamp(72px,10.6vw,230px)}}
 @media(min-width:1800px){.mo2 p{font-size:21px}}
+.dai{grid-template-columns:repeat(3,minmax(0,1fr))}.dai a{aspect-ratio:4/5}.dai b{font-size:clamp(30px,3.2vw,56px)}.dai span{left:clamp(20px,2.4vw,40px);bottom:clamp(22px,2.6vw,44px);font-size:17px}
+.dai img{object-position:50% 20%}
+@media(max-width:760px){.dai{display:grid;grid-template-columns:1fr}.dai a{aspect-ratio:4/5}}
+.rieng{padding-bottom:88px}.chuyen .tt2{margin-top:24px}
+.dat>img{object-position:60% 25%}
+@media(min-width:761px){.k2{columns:2}.k2 img{aspect-ratio:4/5;object-fit:cover;object-position:50% 15%}}
