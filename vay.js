@@ -36,39 +36,39 @@ window.IWB_VAY = [
 "a": "solace-02"
 },
 {
+"s": "peplum",
+"t": "Đường cắt 01",
+"b": "Đường cắt",
+"a": "peplum-01"
+},
+{
+"s": "hoa-ngoc",
+"t": "Đường cắt 02",
+"b": "Đường cắt",
+"a": "hoa-ngoc-02"
+},
+{
+"s": "lech-vai",
+"t": "Đường cắt 03",
+"b": "Đường cắt",
+"a": "lech-vai-02"
+},
+{
+"s": "tre-vai",
+"t": "Đường cắt 04",
+"b": "Đường cắt",
+"a": "tre-vai-02"
+},
+{
 "s": "blossom-01",
 "t": "Blossom 01",
 "b": "Blossom in Dew",
 "a": "blossom-01-01"
 },
 {
-"s": "blossom-02",
-"t": "Blossom 02",
-"b": "Blossom in Dew",
-"a": "blossom-02-01"
-},
-{
-"s": "blossom-04",
-"t": "Blossom 04",
-"b": "Blossom in Dew",
-"a": "blossom-04-01"
-},
-{
 "s": "blossom-06",
 "t": "Blossom 06",
 "b": "Blossom in Dew",
 "a": "blossom-06-01"
-},
-{
-"s": "blossom-07",
-"t": "Blossom 07",
-"b": "Blossom in Dew",
-"a": "blossom-07-01"
-},
-{
-"s": "blossom-08",
-"t": "Blossom 08",
-"b": "Blossom in Dew",
-"a": "blossom-08-01"
 }
 ];

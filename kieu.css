@@ -290,3 +290,5 @@ dialog.to button{position:absolute;min-width:48px;min-height:48px;border:0;backg
 .rieng{padding-bottom:88px}.chuyen .tt2{margin-top:24px}
 .dat>img{object-position:60% 25%}
 @media(min-width:761px){.k2{columns:2}.k2 img{aspect-ratio:4/5;object-fit:cover;object-position:50% 15%}}
+.dai a{aspect-ratio:3/4}.dai img{object-position:50% 40%}
+.dai a:first-child img{object-position:50% 6%}.tin h1{font-size:clamp(42px,4.3vw,66px)}
