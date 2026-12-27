@@ -8,7 +8,21 @@ window.IWB = {
 
   // Dán link Google Apps Script vào đây để lịch hẹn tự về Google Sheet.
   // Để trống: khách copy lịch và gửi qua Zalo.
+  // Link lấy sau khi cài file google-sheet/nhan-lich.gs vào Google Sheet.
   nhanLich: '',
+
+  // ----- Trang đặt lịch -----
+  // Câu trả lời để trống thì web tự ẩn câu hỏi đó.
+  phiThu: '',        // Ví dụ: 'Buổi thử đầu tiên miễn phí.'
+  thoiLuong: '',     // Ví dụ: 'Khoảng 90 phút, một mình bạn một khung giờ.'
+  guiXe: '',         // Ví dụ: 'Gửi xe máy ngay dưới toà nhà.'
+
+  // Các mức ngân sách khách chọn.
+  nganSach: ['15 đến 20 triệu', '20 đến 30 triệu', 'Trên 30 triệu', 'Chưa rõ'],
+
+  // Ngày tiệm nghỉ, khách không chọn được. Viết năm-tháng-ngày.
+  // Ví dụ: ['2027-02-05', '2027-02-06'],
+  ngayNghi: [],
 
   // Tên váy. Đổi vế phải là đổi trên cả web.
   ten: {
